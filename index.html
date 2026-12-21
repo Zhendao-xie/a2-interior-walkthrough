@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沐澄月 A2 户型 · 三维成果在线浏览</title>
+<meta name="description" content="沐澄月 A2 户型三维设计成果：4K Cycles 渲染全景漫游、环绕旋转鸟瞰、第一人称漫游，点开即可在线浏览。">
+<style>
+:root{
+  --bg:#f5efe6; --panel:#fffaf3; --ink:#2a2018; --muted:#7c6a58; --line:#e3d6c4;
+  --accent:#8a5a3b; --accent-ink:#fff7ee; --shadow:0 18px 44px -22px rgba(74,48,28,.45);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.hero{padding:34px 0 12px}
+.brandline{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;color:var(--accent);font-weight:600}
+.brandline::before{content:"";width:26px;height:1px;background:var(--accent)}
+h1{margin:14px 0 8px;font-size:clamp(28px,4.6vw,46px);line-height:1.2;letter-spacing:.01em;font-weight:700}
+.lead{margin:0;color:var(--muted);font-size:15.5px;max-width:640px}
+.heroscene{margin:26px 0 0;border-radius:20px;overflow:hidden;position:relative;box-shadow:var(--shadow);background:#888}
+.heroscene img{display:block;width:100%;height:auto}
+.heroscene .cap{position:absolute;left:16px;bottom:16px;background:rgba(30,22,16,.72);color:#fff4e6;font-size:13px;
+  padding:7px 13px;border-radius:999px;backdrop-filter:blur(8px)}
+section{margin-top:40px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.sec-head h2{margin:0;font-size:20px;letter-spacing:.02em}
+.sec-head span{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;
+  text-decoration:none;color:inherit;box-shadow:0 10px 30px -24px rgba(74,48,28,.5);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d2bfa7}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.thumb{position:relative;aspect-ratio:2/1;overflow:hidden;background:#e9dfd2}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.035)}
+.thumb .go{position:absolute;right:12px;bottom:12px;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:600;
+  padding:7px 14px;border-radius:999px;box-shadow:0 6px 16px -8px rgba(60,36,18,.7)}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{margin:0;font-size:18px;letter-spacing:.01em}
+.body p{margin:0;font-size:14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tag{font-size:12px;color:#6d5743;background:#f1e6d7;border-radius:6px;padding:3px 8px}
+.list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mini{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;
+  text-decoration:none;color:inherit;transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease}
+.mini:hover{border-color:#cdb799;transform:translateY(-2px);box-shadow:0 10px 26px -22px rgba(74,48,28,.55)}
+.mini:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mini .dot{flex:none;width:34px;height:34px;border-radius:10px;background:#efe2d1;color:var(--accent);display:grid;place-items:center;font-size:16px}
+.mini b{display:block;font-size:15px;font-weight:650;line-height:1.35}
+.mini small{display:block;font-size:12.5px;color:var(--muted);line-height:1.5}
+.notes{margin-top:36px;background:#efe5d7;border-radius:16px;padding:18px 20px;font-size:13.5px;color:#5f4e3d}
+.notes b{color:#3a2b20}
+.notes ul{margin:8px 0 0;padding-left:18px}
+.notes li{margin:4px 0}
+footer{padding:28px 0 46px;font-size:12.5px;color:#9a8a78;text-align:center}
+@media (max-width:760px){
+  .hero{padding-top:22px}
+  .grid{grid-template-columns:1fr}
+  .list{grid-template-columns:1fr}
+  .heroscene .cap{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap hero">
+  <div class="brandline">沐澄月 · 5 栋 802 · A2 户型</div>
+  <h1>三维设计成果 · 在线浏览</h1>
+  <p class="lead">点开任意一项即可浏览，无需安装软件。手机支持触摸拖动与双指缩放，电脑用鼠标拖动、滚轮缩放。</p>
+  <figure class="heroscene">
+    <img src="assets/hero.jpg" alt="A2 户型轴测鸟瞰渲染" width="1280" height="960">
+    <figcaption class="cap">Blender Cycles 材质渲染 · 轴测鸟瞰</figcaption>
+  </figure>
+</div>
+
+<div class="wrap">
+  <section>
+    <div class="sec-head">
+      <h2>材质渲染版</h2>
+      <span>按工程材质配置由 Blender Cycles 渲染 · 效果最接近实景</span>
+    </div>
+    <div class="grid">
+      <a class="card" href="pano.html">
+        <div class="thumb"><img src="assets/pano.jpg" alt="客厅 4K 全景渲染预览" width="760" height="380"><span class="go">进入漫游 →</span></div>
+        <div class="body">
+          <h3>渲染漫游 · 4K 实景全景</h3>
+          <p>玄关、客厅、餐厅、厨房、主卧、儿童房、次卧、阳台、客卫、主卫共 10 个视点。拖动环视，点击房间按钮或小地图即可走遍全屋。</p>
+          <div class="tags"><span class="tag">10 张 4096×2048 全景</span><span class="tag">自动漫游</span><span class="tag">约 6.1 MB</span></div>
+        </div>
+      </a>
+      <a class="card" href="orbit.html">
+        <div class="thumb"><img src="assets/orbit.jpg" alt="环绕旋转鸟瞰渲染预览" width="760" height="380"><span class="go">进入旋转 →</span></div>
+        <div class="body">
+          <h3>渲染旋转 · 环绕鸟瞰</h3>
+          <p>36 帧环绕视角，左右拖动即可 360° 旋转，滚轮缩放，放大后可上下拖动平移，也支持自动旋转展示。</p>
+          <div class="tags"><span class="tag">36 帧 1280×960</span><span class="tag">自动旋转</span><span class="tag">约 4.9 MB</span></div>
+        </div>
+      </a>
+    </div>
+    <p style="margin:12px 2px 0;font-size:13px;color:var(--muted)">两个页面顶部可互相切换。</p>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>v14 全屋修复版</h2>
+      <span>结构修正后的三维模型 · 含自由行走模式</span>
+    </div>
+    <div class="list">
+      <a class="mini" href="v14-pano.html">
+        <span class="dot">◎</span>
+        <span><b>渲染全景漫游</b><small>10 房间实景全景 · 轻量 1.5 MB</small></span>
+      </a>
+      <a class="mini" href="v14-orbit.html">
+        <span class="dot">↻</span>
+        <span><b>旋转浏览</b><small>三维模型实时旋转缩放 · 6.4 MB</small></span>
+      </a>
+      <a class="mini" href="v14-walk.html">
+        <span class="dot">⌘</span>
+        <span><b>第一人称漫游</b><small>WASD 行走 · 不能穿墙穿家具</small></span>
+      </a>
+    </div>
+  </section>
+
+  <div class="notes">
+    <b>使用小贴士</b>
+    <ul>
+      <li><b>渲染漫游</b>：按住拖动转头；点底部房间按钮切换到对应房间；右下角小地图也可点击；右上角可开启「自动漫游」。</li>
+      <li><b>渲染旋转</b>：左右拖动旋转，滚轮缩放；放大后上下拖动可调整画面位置。</li>
+      <li><b>第一人称漫游</b>：W A S D 或方向键走动，拖动画面转头；手机端使用屏幕方向键。</li>
+      <li>建议使用较新版本的 Chrome、Safari 或 Edge；微信内置浏览器如显示异常，可点右上角选择「在浏览器打开」。</li>
+    </ul>
+  </div>
+</div>
+
+<footer>沐澄月 A2 户型设计项目 · 三维成果仅供方案沟通参考，尺寸以现场实测为准</footer>
+</body>
+</html>
